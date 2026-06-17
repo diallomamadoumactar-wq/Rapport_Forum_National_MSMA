@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Album, Forum national, Mon Sénégal Mon Avenir</title>
+<meta name="description" content="Album photo du Forum national d'élaboration de messages stratégiques, Dakar, 9-10 juin 2026.">
+<style>
+:root{
+  --blue:#1D4F96;--navy:#143A70;--navy-deep:#0E2B54;--terre:#8E3A1A;
+  --off:#FAFAF7;--white:#FFFFFF;--ink:#1A1816;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+html,body{height:100%}
+body{
+  font-family:Arial,"Helvetica Neue",Helvetica,sans-serif;
+  background:#06182f;color:#fff;overflow:hidden;
+}
+
+/* ---------- Barre haute ---------- */
+.bar{
+  position:fixed;top:0;left:0;right:0;z-index:30;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:1rem 1.4rem;
+  background:linear-gradient(180deg,rgba(6,24,47,.85),rgba(6,24,47,0));
+}
+.bar .title{font-size:.95rem;font-weight:700;letter-spacing:.01em}
+.bar .title span{color:#9DB8E0;font-weight:400}
+.back{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  color:#fff;text-decoration:none;font-size:.82rem;font-weight:600;
+  padding:.5rem .9rem;border-radius:999px;backdrop-filter:blur(6px);
+  transition:background .2s;
+}
+.back:hover{background:rgba(255,255,255,.22)}
+.back svg{width:14px;height:14px;fill:#fff}
+
+/* ---------- Scène ---------- */
+.stage{position:relative;width:100%;height:100%;overflow:hidden}
+.slide{
+  position:absolute;inset:0;
+  opacity:0;transition:opacity 1s ease;
+  display:flex;align-items:center;justify-content:center;
+}
+.slide.active{opacity:1}
+.slide img{
+  width:100%;height:100%;object-fit:cover;
+}
+/* léger zoom ambiant sur la photo active (subtil) */
+.slide.active img{animation:driftslow 9s ease-out both}
+@keyframes driftslow{from{transform:scale(1.06)}to{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.slide.active img{animation:none}}
+
+/* emplacement réservé (tant qu'il n'y a pas de vraie photo) */
+.ph{
+  width:100%;height:100%;
+  background:linear-gradient(150deg,var(--navy-deep),var(--navy) 60%,var(--blue));
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;
+}
+.ph svg{width:64px;height:64px;fill:rgba(255,255,255,.4)}
+.ph b{font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+.ph span{font-size:.85rem;color:rgba(255,255,255,.45);font-style:italic}
+
+/* voile bas pour lisibilité légende */
+.scrim{
+  position:absolute;left:0;right:0;bottom:0;height:38%;z-index:5;
+  background:linear-gradient(0deg,rgba(6,24,47,.78),transparent);
+  pointer-events:none;
+}
+
+/* ---------- Légende ---------- */
+.caption{
+  position:absolute;left:0;right:0;bottom:5.5rem;z-index:10;
+  text-align:center;padding:0 1.4rem;
+  opacity:0;transform:translateY(10px);transition:opacity .7s ease .2s,transform .7s ease .2s;
+}
+.caption.show{opacity:1;transform:none}
+.caption .k{font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9DB8E0;margin-bottom:.4rem}
+.caption .t{font-size:clamp(1.2rem,3vw,1.7rem);font-weight:700;line-height:1.2}
+
+/* ---------- Contrôles ---------- */
+.nav-btn{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:20;
+  width:52px;height:52px;border-radius:50%;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  backdrop-filter:blur(6px);transition:background .2s;
+}
+.nav-btn:hover{background:rgba(255,255,255,.25)}
+.nav-btn svg{width:20px;height:20px;fill:#fff}
+.prev{left:1.2rem}.next{right:1.2rem}
+@media(max-width:640px){.nav-btn{width:44px;height:44px}.prev{left:.6rem}.next{right:.6rem}}
+
+/* ---------- Barre basse : compteur, lecture, points ---------- */
+.controls{
+  position:fixed;bottom:0;left:0;right:0;z-index:30;
+  display:flex;align-items:center;justify-content:center;gap:1.2rem;
+  padding:1.2rem;
+  background:linear-gradient(0deg,rgba(6,24,47,.85),rgba(6,24,47,0));
+}
+.counter{font-size:.85rem;color:#C9D6EA;font-variant-numeric:tabular-nums;min-width:3.2rem;text-align:center}
+.play{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+  color:#fff;cursor:pointer;font-size:.8rem;font-weight:600;
+  padding:.5rem .9rem;border-radius:999px;backdrop-filter:blur(6px);transition:background .2s;
+}
+.play:hover{background:rgba(255,255,255,.22)}
+.play svg{width:13px;height:13px;fill:#fff}
+.dots{display:flex;gap:.5rem}
+.dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);border:0;cursor:pointer;padding:0;transition:background .2s,transform .2s}
+.dot.on{background:#fff;transform:scale(1.3)}
+@media(max-width:520px){.dots{display:none}}
+
+a:focus-visible,button:focus-visible{outline:3px solid #9DB8E0;outline-offset:3px}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="title">Album du Forum <span>· Mon Sénégal, Mon Avenir</span></div>
+  <a class="back" href="index.html">
+    <svg viewBox="0 0 24 24"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg>
+    Retour au rapport
+  </a>
+</div>
+
+<div class="stage" id="stage">
+  <div class="scrim"></div>
+  <button class="nav-btn prev" id="prev" aria-label="Photo précédente">
+    <svg viewBox="0 0 24 24"><path d="M15.4 7.4 14 6l-6 6 6 6 1.4-1.4L10.8 12z"/></svg>
+  </button>
+  <button class="nav-btn next" id="next" aria-label="Photo suivante">
+    <svg viewBox="0 0 24 24"><path d="m8.6 16.6 1.4 1.4 6-6-6-6-1.4 1.4 4.6 4.6z"/></svg>
+  </button>
+  <div class="caption" id="caption">
+    <div class="k" id="cap-k"></div>
+    <div class="t" id="cap-t"></div>
+  </div>
+</div>
+
+<div class="controls">
+  <span class="counter" id="counter">1 / 8</span>
+  <button class="play" id="play" aria-label="Lecture automatique">
+    <svg id="play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    <span id="play-label">Lecture</span>
+  </button>
+  <div class="dots" id="dots"></div>
+</div>
+
+<script>
+/* ============================================================
+   ALBUM, configuration des photos
+   Pour ajouter une vraie photo : renseigne "src" avec le chemin
+   de ton image (ex: "images/ouverture.jpg"). Laisse src vide ("")
+   pour afficher un emplacement réservé.
+   ============================================================ */
+const PHOTOS = [
+  { src:"images/vue-salle.jpg", kicker:"Jour 1", title:"Vue d'ensemble de la salle plénière" },
+  { src:"images/ouverture-discours.jpg", kicker:"Jour 1", title:"Cérémonie d'ouverture" },
+  { src:"images/tribune-officielle.jpg", kicker:"Jour 1", title:"Autorités et invités à la tribune" },
+  { src:"images/presidium.jpg", kicker:"Jour 1", title:"Présidium d'ouverture" },
+  { src:"images/allocution-officielle.jpg", kicker:"Jour 1", title:"Allocution officielle" },
+  { src:"images/allocution-delegation-ue.jpg", kicker:"Jour 1", title:"Allocution de la délégation de l'Union européenne" },
+  { src:"images/interview-presse.jpg", kicker:"Jour 1", title:"Interview avec la presse" },
+  { src:"images/presentation-cadre.jpg", kicker:"Jour 1", title:"Présentation du cadre du forum" },
+  { src:"images/public-attentif.jpg", kicker:"Jour 1", title:"Un public attentif" },
+  { src:"images/salle-comble.jpg", kicker:"Jour 1", title:"Une salle comble" },
+  { src:"images/participants-forces-securite.jpg", kicker:"Jour 1", title:"Forces de défense et de sécurité mobilisées" },
+  { src:"images/theatre-forum-comedien.jpg", kicker:"Jour 1", title:"Théâtre-forum : le comédien en scène" },
+  { src:"images/theatre-forum-migration.jpg", kicker:"Jour 1", title:"Théâtre-forum : la question migratoire" },
+  { src:"images/theatre-forum-scene.jpg", kicker:"Jour 1", title:"Théâtre-forum en représentation" },
+  { src:"images/theatre-forum-intervention.jpg", kicker:"Jour 1", title:"Intervention du public au théâtre-forum" },
+  { src:"images/prise-de-parole-public.jpg", kicker:"Jour 1", title:"Prise de parole dans la salle" },
+  { src:"images/travaux-de-groupe.jpg", kicker:"Jour 2", title:"Travaux de groupe" },
+  { src:"images/echanges-en-groupe.jpg", kicker:"Jour 2", title:"Échanges en petits groupes" },
+  { src:"images/travail-propositions.jpg", kicker:"Jour 2", title:"Travail sur les propositions" },
+  { src:"images/presentation-travaux.jpg", kicker:"Jour 2", title:"Présentation des travaux" },
+  { src:"images/restitution-en-salle.jpg", kicker:"Jour 2", title:"Restitution depuis la salle" },
+  { src:"images/restitution-pleniere.jpg", kicker:"Jour 2", title:"Restitution en plénière" },
+  { src:"images/consolidation-propositions.jpg", kicker:"Jour 2", title:"Consolidation des propositions" },
+  { src:"images/panel-experts.jpg", kicker:"Jour 2", title:"Panel d'experts" },
+  { src:"images/participant-prend-des-notes.jpg", kicker:"Jour 2", title:"Un participant prend des notes" },
+  { src:"images/temps-fort-cloture.jpg", kicker:"Jour 2", title:"Temps fort de la clôture" },
+  { src:"images/allocution-cloture.jpg", kicker:"Jour 2", title:"Allocution de clôture" },
+  { src:"images/photo-de-famille.jpg", kicker:"Jour 2", title:"Photo de famille" },
+  { src:"images/photo-officielle.jpg", kicker:"Jour 2", title:"Photo officielle avec les autorités" },
+  { src:"images/reception-bord-de-mer.jpg", kicker:"Jour 2", title:"Réception au bord de mer" },
+];
+
+const PH_SVG = '<svg viewBox="0 0 24 24"><path d="M21 3H3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM5 17l3.5-4.5 2.5 3L14.5 11l4.5 6H5z"/></svg>';
+
+const stage = document.getElementById('stage');
+const counter = document.getElementById('counter');
+const capWrap = document.getElementById('caption');
+const capK = document.getElementById('cap-k');
+const capT = document.getElementById('cap-t');
+const dotsWrap = document.getElementById('dots');
+const playBtn = document.getElementById('play');
+const playIcon = document.getElementById('play-icon');
+const playLabel = document.getElementById('play-label');
+
+let idx = 0, timer = null, playing = false;
+const DURATION = 5000;
+
+// construire les slides
+const slides = PHOTOS.map((p,i)=>{
+  const d = document.createElement('div');
+  d.className = 'slide';
+  if(p.src){
+    d.innerHTML = '<img src="'+p.src+'" alt="'+(p.title||'')+'">';
+  }else{
+    d.innerHTML = '<div class="ph">'+PH_SVG+'<b>Emplacement photo</b><span>'+(p.title||'')+'</span></div>';
+  }
+  stage.insertBefore(d, stage.querySelector('.scrim'));
+  return d;
+});
+
+// construire les points
+PHOTOS.forEach((_,i)=>{
+  const b = document.createElement('button');
+  b.className = 'dot'; b.setAttribute('aria-label','Aller à la photo '+(i+1));
+  b.addEventListener('click', ()=>go(i,true));
+  dotsWrap.appendChild(b);
+});
+const dots = [...dotsWrap.children];
+
+function render(){
+  slides.forEach((s,i)=>s.classList.toggle('active', i===idx));
+  dots.forEach((d,i)=>d.classList.toggle('on', i===idx));
+  counter.textContent = (idx+1)+' / '+PHOTOS.length;
+  // légende : refaire l'animation
+  capWrap.classList.remove('show');
+  void capWrap.offsetWidth;
+  capK.textContent = PHOTOS[idx].kicker||'';
+  capT.textContent = PHOTOS[idx].title||'';
+  capWrap.classList.add('show');
+}
+function go(n, manual){
+  idx = (n+PHOTOS.length)%PHOTOS.length;
+  render();
+  if(manual && playing) restart();
+}
+function next(manual){ go(idx+1, manual); }
+function prev(manual){ go(idx-1, manual); }
+
+function restart(){ clearInterval(timer); timer = setInterval(()=>next(false), DURATION); }
+function setPlay(on){
+  playing = on;
+  if(on){ restart(); playIcon.innerHTML='<rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/>'; playLabel.textContent='Pause'; }
+  else{ clearInterval(timer); playIcon.innerHTML='<path d="M8 5v14l11-7z"/>'; playLabel.textContent='Lecture'; }
+}
+
+document.getElementById('next').addEventListener('click', ()=>next(true));
+document.getElementById('prev').addEventListener('click', ()=>prev(true));
+playBtn.addEventListener('click', ()=>setPlay(!playing));
+
+// clavier
+document.addEventListener('keydown', e=>{
+  if(e.key==='ArrowRight') next(true);
+  else if(e.key==='ArrowLeft') prev(true);
+  else if(e.key===' '){ e.preventDefault(); setPlay(!playing); }
+  else if(e.key==='Escape'){ window.location.href='index.html'; }
+});
+
+// swipe tactile
+let x0=null;
+stage.addEventListener('touchstart', e=>{ x0=e.touches[0].clientX; }, {passive:true});
+stage.addEventListener('touchend', e=>{
+  if(x0===null) return;
+  const dx = e.changedTouches[0].clientX - x0;
+  if(Math.abs(dx)>40){ dx<0 ? next(true) : prev(true); }
+  x0=null;
+}, {passive:true});
+
+render();
+</script>
+</body>
+</html>

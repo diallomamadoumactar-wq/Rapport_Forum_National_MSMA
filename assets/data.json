@@ -1,0 +1,584 @@
+{
+  "meta": {
+    "titre": "Forum national d'élaboration de messages stratégiques",
+    "sousTitre": "Lutter contre la migration irrégulière et promouvoir les opportunités locales au Sénégal",
+    "dates": "09 – 10 juin 2026",
+    "lieu": "Hôtel Noom (ex-Radisson Blu), Dakar",
+    "accroche": "Jeunesse, opportunités et migration : quels messages pour un avenir au Sénégal ?"
+  },
+  "chiffres": [
+    {
+      "big": "2",
+      "label": "journées de travaux"
+    },
+    {
+      "big": "4",
+      "label": "groupes thématiques"
+    },
+    {
+      "big": "60+",
+      "label": "participants mobilisés"
+    },
+    {
+      "big": "4",
+      "label": "rotations croisées"
+    }
+  ],
+  "acteurs": [
+    "Administrations publiques",
+    "Organisations internationales & PTF",
+    "Médias et communicateurs",
+    "Société civile",
+    "Universitaires et experts",
+    "Artistes et acteurs culturels",
+    "Leaders religieux et coutumiers",
+    "Associations de migrants de retour",
+    "Représentants des régions de l'intérieur"
+  ],
+  "deroule": {
+    "j1": [
+      {
+        "h": "10h00",
+        "t": "Cérémonie d'ouverture",
+        "d": "Mot de bienvenue du modérateur M. Moussa Seydou Diallo"
+      },
+      {
+        "h": "",
+        "t": "Allocution Union européenne",
+        "d": "Mme Nathalie Brayard Vom Stein, Cheffe de la Coopération, représentant l'Ambassadeur Jean-Marc Pisani"
+      },
+      {
+        "h": "",
+        "t": "Théâtre-forum ARCOTS",
+        "d": "Troupe dirigée par Pape Faye : mise en scène d'un drame migratoire"
+      },
+      {
+        "h": "",
+        "t": "Allocution CILMI",
+        "d": "Dr Modou Diagne, Secrétaire permanent du Comité interministériel de lutte contre la migration irrégulière : présentation de la SNLMI et de ses résultats, appel à dépasser le tout-sécuritaire"
+      },
+      {
+        "h": "11h30",
+        "t": "Projection documentaire",
+        "d": "« L'océan n'est pas une route, c'est un cimetière » (groupe Synopsis)"
+      },
+      {
+        "h": "",
+        "t": "Constitution des 4 groupes",
+        "d": "Présentation des thématiques et des fiches techniques de travail"
+      },
+      {
+        "h": "15h30",
+        "t": "Travaux et rotations",
+        "d": "1re rotation G1-G2 / G3-G4, puis 2e rotation G1-G3 / G2-G4"
+      }
+    ],
+    "j2": [
+      {
+        "h": "09h35",
+        "t": "3e rotation des groupes",
+        "d": "G1-G4 et G2-G3, enrichissement croisé des propositions"
+      },
+      {
+        "h": "10h45",
+        "t": "Consolidation",
+        "d": "Reconstitution des groupes initiaux, stabilisation des propositions"
+      },
+      {
+        "h": "",
+        "t": "Synthèse en plénière",
+        "d": "Restitution des quatre groupes par les rapporteurs"
+      },
+      {
+        "h": "",
+        "t": "Conclusions & recommandations",
+        "d": "Mise en réseau des participants, relais territorial des FDS"
+      },
+      {
+        "h": "17h00",
+        "t": "Cérémonie de clôture",
+        "d": "Mme Ngoné Ndoye (participants), M. Andiran Miguel Rojo (UE), Lt-Col Abou Sow (CILMI)"
+      }
+    ]
+  },
+  "methodo": {
+    "principe": "Chaque groupe travaille une thématique sur la base d'une fiche technique à consignes, puis échange ses membres avec les autres groupes par rotations successives. Présidents et rapporteurs restent en poste pour assurer la continuité.",
+    "etapes": [
+      {
+        "n": "1",
+        "t": "Constitution",
+        "d": "4 groupes d'au moins 15 participants, désignation président + rapporteur"
+      },
+      {
+        "n": "2",
+        "t": "Production initiale",
+        "d": "Chaque groupe renseigne sa fiche thématique"
+      },
+      {
+        "n": "3",
+        "t": "Rotations croisées",
+        "d": "3 rotations successives pour enrichir chaque thématique de regards extérieurs"
+      },
+      {
+        "n": "4",
+        "t": "Consolidation",
+        "d": "Retour aux groupes initiaux, stabilisation et synthèse plénière"
+      }
+    ]
+  },
+  "g1": {
+    "titre": "Narratifs et communication",
+    "president": "Cap. Mamadou Lamine Seck",
+    "rapporteur": "Mamadou Faye",
+    "recitsPositifs": [
+      "L'ambition de réussite (déém tékki)",
+      "Un moyen rapide d'ascension sociale",
+      "La recherche d'un emploi"
+    ],
+    "recitsNegatifs": [
+      "L'idéalisation de la devise étrangère",
+      "Le danger de l'émigration irrégulière",
+      "Le chômage et la précarité",
+      "La pression sociale"
+    ],
+    "recitsExterieur": [
+      "Le trafic et la répression",
+      "Les difficultés d'obtention du visa"
+    ],
+    "pourquoi": [
+      "L'image valorisée de la diaspora",
+      "Les transferts d'argent des émigrés",
+      "L'acquisition d'actifs et les investissements",
+      "Le discours fataliste de certains leaders",
+      "Les mariages luxueux financés par les émigrés",
+      "Les récits de traversées réussies",
+      "L'influence des réseaux sociaux"
+    ],
+    "effets": [
+      "Incitation à l'émigration irrégulière",
+      "Élargissement du phénomène aux femmes et enfants",
+      "Retour forcé et drames humains",
+      "L'image de l'Occident inhibe l'initiative locale"
+    ],
+    "narratifsAlt": [
+      {
+        "wo": "Gueum sa boop",
+        "fr": "Crois en toi"
+      },
+      {
+        "wo": "Tekki fi",
+        "fr": "Réussir ici"
+      },
+      {
+        "wo": "Ndaaw mooy tabaax réwaam",
+        "fr": "C'est la jeunesse qui bâtit son pays"
+      },
+      {
+        "wo": "Tukki du tekki",
+        "fr": "Voyager n'est pas réussir"
+      },
+      {
+        "wo": "Kenn xaaru ñu fi",
+        "fr": "Personne ne nous attend en Europe"
+      },
+      {
+        "wo": "Aar sama njaboot, suxali sama réew",
+        "fr": "Protéger ma famille, développer mon pays"
+      },
+      {
+        "wo": "Jëf ngir ëllëg",
+        "fr": "Agir pour demain"
+      },
+      {
+        "wo": "Suxali sa réew",
+        "fr": "Développer son pays"
+      }
+    ],
+    "cibles": [
+      "Jeunes",
+      "Femmes",
+      "Familles",
+      "Communautés",
+      "Leaders religieux et coutumiers",
+      "Convoyeurs et professionnels de la pêche"
+    ]
+  },
+  "g2": {
+    "titre": "Réduction de la désinformation sur la migration",
+    "sources": [
+      "Communauté locale : mareyeurs, jeunes des quais, familles",
+      "Passeurs, recruteurs, organisateurs",
+      "Médias, réseaux sociaux, leaders d'opinion",
+      "Communautés des pays de transit et destination",
+      "Certaines agences de voyage informelles",
+      "Migrants établis à l'étranger (influenceurs)"
+    ],
+    "diffuseurs": [
+      "Appels téléphoniques et groupes WhatsApp",
+      "Réseaux sociaux (messages codés, rumeurs)",
+      "Photos et vidéos virales",
+      "Médias : télévision, affiches, podcasts"
+    ],
+    "canaux": [
+      "Médias classiques : radios communautaires, TV, presse",
+      "Réseaux sociaux : TikTok, WhatsApp, Instagram, Facebook",
+      "Relais communautaires : autorités religieuses et coutumières, IEF",
+      "Séries, téléfilms, sketchs, navétanes",
+      "Consultations directes : réunions, thé-débat, Penc",
+      "Curricula de formation intégrant l'éducation à la migration"
+    ],
+    "pertinence": [
+      "Témoignages de rescapés et de migrants de retour",
+      "Adaptation cible / langue / culture",
+      "Messages courts, concis et véridiques",
+      "Recours à l'intelligence artificielle"
+    ],
+    "effets": [
+      "Changement de comportement",
+      "Prise de conscience, rétablissement de la vérité",
+      "Recherche de solutions alternatives",
+      "Promotion de la migration circulaire et des voies légales"
+    ],
+    "apportsRotation": [
+      "Ajouter les médias comme sources de désinformation",
+      "Impliquer la diaspora dans la conscientisation",
+      "Mobiliser les données d'études (Afrobaromètre) sur l'usage des médias pour un meilleur ciblage"
+    ]
+  },
+  "g3": {
+    "titre": "Alternatives et valorisation des potentialités locales",
+    "president": "Moustapha Fall",
+    "rapporteur": "Magno Baldé",
+    "opportunites": [
+      "Programmes de financement des jeunes (DER, ANIDA, banques, diaspora)",
+      "Entrepreneuriat local : transformation, élevage, pisciculture, numérique",
+      "Formation professionnelle et dispositifs d'insertion (3FPT)",
+      "Disponibilité des terres agricoles (loi Agro-Sylvo-Pastorale)",
+      "Tourisme, patrimoine et industries créatives",
+      "Mobilité régulière : migration circulaire, bourses d'étude",
+      "Opportunités du pétrole et du gaz pour les jeunes"
+    ],
+    "diffuseurs": [
+      "Pôle Emploi, direction de l'emploi, chambres de métiers",
+      "Collectivités territoriales, ARD, société civile",
+      "Créateurs de contenu certifiés, communicateurs traditionnels",
+      "Radios communautaires, CLPA, acteurs culturels"
+    ],
+    "valorisation": [
+      "Développer les compétences techniques et managériales",
+      "Valoriser et primer les modèles de réussite locale",
+      "Moderniser et labéliser les produits locaux (made in Sénégal)",
+      "Cartographier les ressources territoriales",
+      "Renforcer l'éducation financière et l'accès au crédit",
+      "Créer un guichet unique d'accompagnement"
+    ],
+    "messages": [
+      {
+        "wo": "Tukki taxul tekki",
+        "fr": "La migration n'est pas la seule voie de réussite"
+      },
+      {
+        "wo": "Ben leguey jarul xeb",
+        "fr": "Il n'y a pas de sot métier"
+      },
+      {
+        "wo": "Sunu xarañte mën na suxali sunu réew",
+        "fr": "Nos talents peuvent transformer notre pays"
+      },
+      {
+        "wo": "Jàppale jigéen mu am suuf",
+        "fr": "Donner la terre à la femme, c'est nourrir la famille"
+      }
+    ],
+    "effets": [
+      "Prise de conscience des opportunités locales",
+      "Réduction du phénomène migratoire irrégulier",
+      "Renforcement du développement local",
+      "Incitation à la création d'entreprise et fierté de servir"
+    ],
+    "apportsRotation": [
+      "Ajouter l'État, les collectivités et le secteur privé aux cibles prioritaires",
+      "Intégrer les structures d'encadrement (3FPT, ADEPME) aux mécanismes de financement"
+    ]
+  },
+  "g4": {
+    "titre": "Propositions de scénarios et supports de sensibilisation",
+    "consigne": "Imaginer des messages (audio, vidéo, affiches) adaptés à chaque cible, en faisant varier ton, contenu et format en vue d'un changement de comportement.",
+    "cibles": [
+      {
+        "nom": "Jeunes",
+        "icon": "ic_users.png",
+        "formats": "Sketch interactif, réseaux sociaux, success story, gaming, sponsoring",
+        "types": "Informatif (risques), émotionnel (témoignage), alternatif (opportunités)",
+        "scenario": "Récit d'un migrant de retour sur la précarité vécue ; vidéo d'un jeune entrepreneur qui emploie et réussit ici ; recours aux influenceurs et stars du football pour porter la réussite locale."
+      },
+      {
+        "nom": "Famille",
+        "icon": "ic_family.png",
+        "formats": "Causerie, thé-débat, sketch, VAD, insertions dans les séries suivies",
+        "types": "Informatif, émotionnel, alternatif",
+        "scenario": "Mise en scène du financement familial d'un départ et de la désillusion ; spot en langues locales valorisant le financement de la formation plutôt que du voyage ; témoignages de mères de migrants de retour."
+      },
+      {
+        "nom": "Diaspora",
+        "icon": "ic_globe.png",
+        "formats": "Campagne digitale, communication interpersonnelle, relais associatifs",
+        "types": "Informatif, alternatif",
+        "scenario": "Encourager l'investissement et l'accompagnement des jeunes ; un émigré finance la formation de son frère qui obtient un emploi décent ; récits authentiques sur les conditions de vie réelles."
+      },
+      {
+        "nom": "Décideurs",
+        "icon": "ic_balance.png",
+        "formats": "Plaidoyer, table ronde multi-acteurs, foras, plateaux télé",
+        "types": "Informatif, alternatif",
+        "scenario": "Accords bilatéraux et conventions ; protection du foncier rural ; accès à la terre pour les jeunes ; éducation civique dans les curricula ; mise en relation producteurs-marchés."
+      },
+      {
+        "nom": "Secteur privé",
+        "icon": "ic_work.png",
+        "formats": "Rencontres, tables rondes",
+        "types": "Informatif",
+        "scenario": "Favoriser la création d'emploi et les PPP ; privilégier le recrutement local ; accompagner la formalisation des PME créées par les jeunes."
+      },
+      {
+        "nom": "Convoyeurs",
+        "icon": "ic_warn.png",
+        "formats": "Affiches, campagne",
+        "types": "Informatif (risques d'emprisonnement)",
+        "scenario": "Affiche d'un convoyeur arrêté par la gendarmerie ; message dissuasif sur les conséquences pénales."
+      }
+    ]
+  },
+  "synthese": {
+    "convergences": [
+      {
+        "t": "Basculer vers le positif",
+        "d": "Les quatre groupes convergent : valoriser la réussite locale plutôt que dramatiser le départ. Le récit des opportunités prime sur le récit du risque."
+      },
+      {
+        "t": "Le pair comme porte-voix",
+        "d": "Migrants de retour, témoignages, success stories incarnées reviennent dans chaque fiche. Le message porté par un pair est jugé plus crédible que la parole institutionnelle."
+      },
+      {
+        "t": "La langue et la proximité",
+        "d": "Messages courts, en langues locales, adaptés aux spécificités zonales. Le wolof et les registres communautaires sont posés comme condition d'efficacité."
+      },
+      {
+        "t": "La famille, arbitre de la décision",
+        "d": "G1 et G4 désignent la cellule familiale comme cible-relais : la décision de partir se joue souvent dans le foyer."
+      },
+      {
+        "t": "Cibler au-delà des jeunes",
+        "d": "Les rotations ont élargi les cibles à l'État, aux collectivités et au secteur privé : la réponse est systémique, pas seulement communicationnelle."
+      }
+    ],
+    "arbitrages": [
+      {
+        "t": "Choc émotionnel ou récit désirable ?",
+        "d": "Certaines propositions misent sur l'imagerie du naufrage (panneaux, documentaire), d'autres sur la valorisation positive. À arbitrer : le registre de la peur informe mais s'épuise et peut banaliser.",
+        "reco": "Doser le choc, ancrer durablement dans le désirable."
+      },
+      {
+        "t": "Stigmatisation du retour",
+        "d": "Le risque de stigmatiser les migrants de retour est explicitement soulevé par G4, alors que d'autres propositions les exposent en figures d'échec.",
+        "reco": "Traiter le retour avec dignité, jamais comme un contre-exemple."
+      },
+      {
+        "t": "Ton institutionnel ou voix de pair ?",
+        "d": "La défiance envers le discours officiel impose de faire porter le message par des relais crédibles plutôt que par une voix d'autorité.",
+        "reco": "Effacer la posture institutionnelle au profit des pairs et des créateurs."
+      }
+    ],
+    "orientations": [
+      {
+        "icon": "ic_compass_w.png",
+        "t": "Un territoire de marque positif",
+        "d": "« Ici » / « Fii » comme signature : l'avenir se construit au Sénégal."
+      },
+      {
+        "icon": "ic_users.png",
+        "t": "Des héros réels et locaux",
+        "d": "Portraits de réussite incarnés, désirables et crédibles."
+      },
+      {
+        "icon": "ic_mobile.png",
+        "t": "Des formats natifs et sociaux",
+        "d": "Vidéo courte, série, contenu pensé pour circuler sur les réseaux."
+      },
+      {
+        "icon": "ic_family.png",
+        "t": "La famille et la communauté",
+        "d": "Activer les relais familiaux, religieux et coutumiers."
+      },
+      {
+        "icon": "ic_balance_w.png",
+        "t": "Une réponse systémique",
+        "d": "Articuler communication, opportunités économiques et plaidoyer."
+      }
+    ]
+  },
+  "recommandations": [
+    "Mise en place d'un réseau des participants pour accompagner la mise en œuvre de la campagne nationale",
+    "Partage par les Forces de défense et de sécurité des contacts et numéros verts dans les zones cibles (Mbour, Fatick, Kaolack, Rufisque, Thiès, Ziguinchor)",
+    "Capitalisation de l'expérience des personnes ressources et des migrants de retour",
+    "Mobilisation des données d'études existantes pour affiner le ciblage de la communication"
+  ],
+  "presse": {
+    "periode": "du 08 au 11 juin 2026",
+    "intro": "Le Forum a généré une couverture médiatique nationale soutenue, en français et en wolof, sur quatre canaux : télévision, presse écrite, presse en ligne et réseaux sociaux. Cette visibilité ancre le message du programme auprès du grand public et lui confère une caution institutionnelle forte.",
+    "chiffres": [
+      {
+        "big": "33",
+        "label": "retombées médiatiques"
+      },
+      {
+        "big": "13",
+        "label": "médias mobilisés"
+      },
+      {
+        "big": "4",
+        "label": "canaux : TV, presse, web, digital"
+      },
+      {
+        "big": "2",
+        "label": "langues : FR et wolof"
+      }
+    ],
+    "repartition": [
+      {
+        "canal": "Digital (réseaux sociaux)",
+        "pct": 36,
+        "detail": "12 posts sur les pages digitales du forum (FR et wolof)"
+      },
+      {
+        "canal": "Presse en ligne",
+        "pct": 30,
+        "detail": "10 articles : PressAfrik, APS, RTS.sn, Leral, Sud Quotidien, SeneNews"
+      },
+      {
+        "canal": "Télévision",
+        "pct": 24,
+        "detail": "8 passages : 2STV, ITV, TFM, Solo Media (FR et wolof)"
+      },
+      {
+        "canal": "Presse écrite",
+        "pct": 10,
+        "detail": "3 parutions : Le Soleil, Sud Quotidien, L'Observateur"
+      }
+    ],
+    "digital": {
+      "total": "12 posts",
+      "detail": "Relais en temps réel sur les pages digitales officielles du forum, en français et en wolof : annonces, temps forts, citations des intervenants et visuels de l'atelier.",
+      "points": [
+        "Couverture live des deux journées (ouverture, travaux, clôture)",
+        "Déclinaison bilingue systématique (français et wolof)",
+        "Mise en avant des temps forts : allocutions, théâtre-forum, restitutions"
+      ]
+    },
+    "tv": [
+      {
+        "media": "2STV",
+        "fr": "Le Journal 20h, La Grande Édition du Soir (Hadjara Cissé)",
+        "wo": "Xibaar Yi 19h (Coumba Guissé)",
+        "date": "09 juin"
+      },
+      {
+        "media": "ITV",
+        "fr": "JT 20h, édition française (Mamadou Sy)",
+        "wo": "JT 19h, édition wolof (Aminata Kor)",
+        "date": "09 juin"
+      },
+      {
+        "media": "TFM",
+        "fr": "JT 20h, édition française (Mamadou Ndiaye)",
+        "wo": "JT 13h, édition wolof (Habib Faye)",
+        "date": "11 juin"
+      },
+      {
+        "media": "Solo Media (Leral)",
+        "fr": "Le Journal 19h (Marème Soda Ndiaye)",
+        "wo": "Xibaar Yi 08h (El H. Mansour Diop)",
+        "date": "09 juin"
+      }
+    ],
+    "ecrite": [
+      {
+        "media": "Le Soleil",
+        "titre": "Le Sénégal enregistre une baisse de moitié des départs vers les Îles Canaries",
+        "info": "Société, p.21, 10 juin"
+      },
+      {
+        "media": "Sud Quotidien",
+        "titre": "Migration irrégulière : l'urgence d'un nouveau récit",
+        "info": "Actualité, p.2, 10 juin"
+      },
+      {
+        "media": "L'Observateur",
+        "titre": "Baisse de moitié des départs vers les Îles Canaries",
+        "info": "Société, p.9, 10 juin"
+      }
+    ],
+    "web": [
+      {
+        "media": "PressAfrik",
+        "angle": "L'UE plaide pour des perspectives locales en faveur de la jeunesse"
+      },
+      {
+        "media": "APS",
+        "angle": "Reprise par l'agence publique nationale : caution institutionnelle forte",
+        "retenir": true
+      },
+      {
+        "media": "RTS.sn",
+        "angle": "Relais du média public audiovisuel : très forte audience grand public",
+        "retenir": true
+      },
+      {
+        "media": "Leral.net",
+        "angle": "Trois articles sur la baisse des départs et les interpellations"
+      },
+      {
+        "media": "Sud Quotidien.sn",
+        "angle": "« L'urgence d'un nouveau récit » et baisse des arrivées"
+      },
+      {
+        "media": "SeneNews",
+        "angle": "Reprise par l'un des sites les plus suivis du pays",
+        "retenir": true
+      }
+    ],
+    "angles": [
+      "La baisse de moitié des départs vers les Canaries (donnée CILMI) largement reprise",
+      "Le plaidoyer de l'UE pour des perspectives locales en faveur de la jeunesse",
+      "L'idée d'un « nouveau récit » sur la migration, en écho direct à l'objet du forum"
+    ]
+  },
+  "cilmi": {
+    "intro": "Représentant le Ministre de l'Intérieur et de la Sécurité publique, le Dr Modou Diagne, Secrétaire permanent du CILMI, a inscrit le forum dans un cadre stratégique national clair : la réponse à la migration irrégulière ne peut être uniquement sécuritaire ; elle doit être globale, coordonnée, et fondée sur la prévention, l'information juste, la création d'opportunités et la promotion d'alternatives crédibles.",
+    "snlmi": [
+      "La prévention",
+      "La gestion des frontières",
+      "La répression des réseaux criminels",
+      "L'appui et la protection des migrants",
+      "Le retour et la réinsertion"
+    ],
+    "chiffres": [
+      {
+        "big": "9 554 → 4 918",
+        "label": "arrivées aux Îles Canaries",
+        "sub": "2024 vers 2025 (source CCADM / CILMI)"
+      },
+      {
+        "big": "10 457 → 3 090",
+        "label": "décès en mer, toutes routes",
+        "sub": "recul de la mortalité d'une année sur l'autre"
+      },
+      {
+        "big": "2035",
+        "label": "horizon d'endiguement durable",
+        "sub": "objectif de la stratégie nationale"
+      }
+    ],
+    "territorialisation": "La stratégie centrale se décline localement via les Comités régionaux et départementaux (CRLMI et CDLMI). Le CILMI a posé une exigence forte pour la campagne : les messages ne doivent pas être des « slogans génériques venus de la capitale », mais des contenus contextualisés, ciblés et porteurs d'espoir concret, adaptés aux réalités de chaque territoire."
+  }
+}
